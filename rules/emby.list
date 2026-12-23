@@ -1,6 +1,7 @@
 # ----------------------Emby（对应原来的 sub-rule-emby）
 # ------------白
 DOMAIN,emby.my #月饼
+DOMAIN,proxyz-c12d559e06d0bf7f.louyumingdeshizhu.com #月饼.播放链接
 # ------------
 DOMAIN,yxrkemby.haosao.de #乐观.CF线路(优选)
 DOMAIN,emby.haosao.de #乐观.CF线路(无优选)
